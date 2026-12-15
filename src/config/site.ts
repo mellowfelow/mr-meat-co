@@ -229,8 +229,8 @@ export const CONTACT = {
   /** Entity-encoded form for rendering the address as visible text
    *  (use with dangerouslySetInnerHTML). The plain `email` stays for mailto: links. */
   emailHtml: "orders&#64;mrmeatandco.com.au",
-  phone: "+61 480 811 308",
-  whatsapp: "+61 480 811 308",
+  phone: "+61 480 812 034",
+  whatsapp: "+61 480 812 034",
   address: "Unit 4, 120 Sydney Butcher Way, Alexandria NSW 2015",
   hq: "Sydney, NSW, Australia",
   country: "Australia",
@@ -260,9 +260,9 @@ export const FORMS = {
 
 export const CHAT = {
   channels: [
-    { type: "whatsapp", label: "WhatsApp Direct", value: "+61 480 811 308", url: "https://wa.me/61480811308" },
+    { type: "whatsapp", label: "WhatsApp Direct", value: "+61 480 812 034", url: "https://wa.me/61480812034" },
     { type: "email", label: "Order Email", value: "orders@mrmeatandco.com.au", url: "mailto:orders@mrmeatandco.com.au" },
-    { type: "phone", label: "Call or Text", value: "+61 480 811 308", url: "tel:+61480811308" },
+    { type: "phone", label: "Call or Text", value: "+61 480 812 034", url: "tel:+61480812034" },
   ]
 };
 
