@@ -87,7 +87,7 @@ export default function AboutPage() {
       {/* Featured Photo */}
       <div className="relative aspect-[21/9] rounded-3xl overflow-hidden border border-[#991B1B]/40 shadow-2xl">
         <SmartImage
-          src="https://picsum.photos/seed/about-butcher/1200/600"
+          src="/images/hero/hero-1.webp"
           alt="Mr Meat & Co Alexandria Sydney Workshop"
           fill
           priority

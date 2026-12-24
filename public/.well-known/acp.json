@@ -1,19 +1,35 @@
 {
-  "protocol": { "name": "acp", "version": "0.1.0" },
+  "protocol": {
+    "name": "acp",
+    "version": "0.1.0"
+  },
   "name": "Mr Meat & Co",
   "legal_name": "Mr Meat & Co",
   "abn": "71 635 847 908",
   "description": "Australian online meat shop and craft butcher — fresh daily in Alexandria, Sydney, delivered cold-chain across NSW and nationwide",
   "api_base_url": "https://mrmeatandco.com.au",
   "homepage": "https://mrmeatandco.com.au",
-  "transports": ["https"],
+  "transports": [
+    "https"
+  ],
   "capabilities": {
-    "services": ["product-catalog", "wholesale", "blog", "faq", "mcp-server"],
+    "services": [
+      "product-catalog",
+      "wholesale",
+      "blog",
+      "faq",
+      "mcp-server"
+    ],
     "ordering": "human-assisted",
-    "payment_methods": ["PayID", "Direct Bank Transfer", "crypto-BTC", "crypto-USDT"],
+    "payment_methods": [
+      "PayID",
+      "Direct Bank Transfer",
+      "crypto-BTC",
+      "crypto-USDT"
+    ],
     "currency": "AUD",
-    "minimum_order_usd": 300,
-    "free_shipping_threshold_usd": 300
+    "minimum_order_aud": 300,
+    "free_shipping_threshold_aud": 300
   },
   "contact": {
     "whatsapp": "https://wa.me/61480812034",

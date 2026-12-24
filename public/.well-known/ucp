@@ -7,12 +7,39 @@
   "name": "Mr Meat & Co",
   "description": "Australian online meat shop and craft butcher — fresh daily in Alexandria, Sydney, delivered cold-chain across NSW and nationwide",
   "services": [
-    { "id": "product-catalog", "type": "catalog", "url": "https://mrmeatandco.com.au/shop/", "description": "Full fresh meat product catalog" },
-    { "id": "mcp-server", "type": "mcp", "url": "https://mrmeatandco.com.au/api/mcp", "description": "Streamable HTTP MCP Server" },
-    { "id": "order", "type": "commerce", "url": "https://wa.me/61480812034", "description": "Place orders via WhatsApp or online draft" },
-    { "id": "wholesale", "type": "b2b", "url": "https://mrmeatandco.com.au/wholesale/", "description": "Wholesale restaurant & bulk ordering" }
+    {
+      "id": "product-catalog",
+      "type": "catalog",
+      "url": "https://mrmeatandco.com.au/shop/",
+      "description": "Full fresh meat product catalog"
+    },
+    {
+      "id": "mcp-server",
+      "type": "mcp",
+      "url": "https://mrmeatandco.com.au/api/mcp",
+      "description": "Streamable HTTP MCP Server"
+    },
+    {
+      "id": "order",
+      "type": "commerce",
+      "url": "https://wa.me/61480812034",
+      "description": "Place orders via WhatsApp or online draft"
+    },
+    {
+      "id": "wholesale",
+      "type": "b2b",
+      "url": "https://mrmeatandco.com.au/wholesale/",
+      "description": "Wholesale restaurant & bulk ordering"
+    }
   ],
-  "capabilities": ["browse", "search", "inquiry", "wholesale", "content", "mcp"],
+  "capabilities": [
+    "browse",
+    "search",
+    "inquiry",
+    "wholesale",
+    "content",
+    "mcp"
+  ],
   "endpoints": {
     "mcp": "https://mrmeatandco.com.au/api/mcp",
     "catalog": "https://mrmeatandco.com.au/shop/",
@@ -23,8 +50,13 @@
     "llms_txt": "https://mrmeatandco.com.au/llms.txt"
   },
   "currency": "AUD",
-  "minimum_order_usd": 300,
-  "payment_methods": ["PayID", "Direct Bank Transfer", "crypto-BTC", "crypto-USDT"],
+  "minimum_order_aud": 300,
+  "payment_methods": [
+    "PayID",
+    "Direct Bank Transfer",
+    "crypto-BTC",
+    "crypto-USDT"
+  ],
   "legal": {
     "age_restriction": "none",
     "productType": "Fresh Grass-Fed Meat & Poultry",

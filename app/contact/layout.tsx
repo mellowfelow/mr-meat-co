@@ -11,6 +11,15 @@ export const metadata: Metadata = withOpenGraph({
   alternates: { canonical: `https://${SITE.domain}/contact/` },
 });
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `https://${SITE.domain}/` },
+    { '@type': 'ListItem', position: 2, name: 'Contact', item: `https://${SITE.domain}/contact/` },
+  ],
+};
+
 const contactSchema = {
   '@context': 'https://schema.org',
   '@type': 'ContactPage',
@@ -44,7 +53,7 @@ const contactSchema = {
 export default function ContactLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <JsonLd data={contactSchema} />
+      <JsonLd data={[contactSchema, breadcrumbSchema]} />
       {children}
     </>
   );

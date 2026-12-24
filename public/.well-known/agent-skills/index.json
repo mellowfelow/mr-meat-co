@@ -4,11 +4,41 @@
   "url": "https://mrmeatandco.com.au",
   "description": "Australian online meat shop and craft butcher — fresh daily in Alexandria, Sydney, delivered cold-chain across NSW and nationwide",
   "skills": [
-    { "name": "search-products", "type": "commerce", "description": "Search products by keyword (e.g. beef mince), category, or max price", "url": "https://mrmeatandco.com.au/api/mcp", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" },
-    { "name": "browse-catalog", "type": "navigation", "description": "Browse the full butcher product catalog by category", "url": "https://mrmeatandco.com.au/shop/", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" },
-    { "name": "order-draft", "type": "commerce", "description": "Create a prefilled order draft URL for human WhatsApp or form checkout", "url": "https://mrmeatandco.com.au/api/mcp", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" },
-    { "name": "wholesale-inquiry", "type": "commerce", "description": "Wholesale pricing tiers and bulk restaurant ordering", "url": "https://mrmeatandco.com.au/wholesale/", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" },
-    { "name": "product-education", "type": "content", "description": "Educational butchery blog content and guides on beef mince fat ratios", "url": "https://mrmeatandco.com.au/blog/", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" },
-    { "name": "contact", "type": "support", "description": "Contact Sydney butchers for product questions or cold-chain delivery support", "url": "https://mrmeatandco.com.au/contact/", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" }
+    {
+      "name": "search-products",
+      "type": "commerce",
+      "description": "Search products by keyword (e.g. beef mince), category, or max price",
+      "url": "https://mrmeatandco.com.au/api/mcp"
+    },
+    {
+      "name": "browse-catalog",
+      "type": "navigation",
+      "description": "Browse the full butcher product catalog by category",
+      "url": "https://mrmeatandco.com.au/shop/"
+    },
+    {
+      "name": "order-draft",
+      "type": "commerce",
+      "description": "Create a prefilled order draft URL for human WhatsApp or form checkout",
+      "url": "https://mrmeatandco.com.au/api/mcp"
+    },
+    {
+      "name": "wholesale-inquiry",
+      "type": "commerce",
+      "description": "Wholesale pricing tiers and bulk restaurant ordering",
+      "url": "https://mrmeatandco.com.au/wholesale/"
+    },
+    {
+      "name": "product-education",
+      "type": "content",
+      "description": "Educational butchery blog content and guides on beef mince fat ratios",
+      "url": "https://mrmeatandco.com.au/blog/"
+    },
+    {
+      "name": "contact",
+      "type": "support",
+      "description": "Contact Sydney butchers for product questions or cold-chain delivery support",
+      "url": "https://mrmeatandco.com.au/contact/"
+    }
   ]
 }

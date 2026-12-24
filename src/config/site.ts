@@ -158,7 +158,7 @@ export function subcategorySlug(name: string): string {
  *  og:updated_time so they stay stable between deploys instead of being stamped
  *  with every build time (Google discards lastmod it can't trust). Bump this
  *  only when content genuinely changes. */
-export const CONTENT_UPDATED = "2026-11-10T00:00:00.000Z";
+export const CONTENT_UPDATED = "2026-12-24T00:00:00.000Z";
 
 const DESC_SUFFIX = " Cold-chain refrigerated delivery across NSW from our Alexandria, Sydney butchery.";
 const DESC_SUFFIX_SHORT = " Cold-chain delivery across NSW.";
@@ -5730,7 +5730,7 @@ export const PRODUCTS: Product[] = [
     ["Fresh Chilled", "Vacuum Sealed"],
     null,
     ["Pork > Bones & Broth", "Slow Cooking", "Fresh Chilled", "Budget Friendly"],
-    "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?q=80&w=1200&auto=format&fit=crop",
+    "/images/pork-hock.webp",
     {
       seo_title: "Buy Pork Bones Online | Pork Neck Bones for Broth — Mr Meat & Co",
       seo_meta_description: "Buy Australian pork neck bones online — meaty, marrow-rich bones for tonkotsu ramen broth and stock. Human-grade, delivered cold across Sydney."
@@ -5753,7 +5753,7 @@ export const PRODUCTS: Product[] = [
     ["Fresh Chilled", "Vacuum Sealed"],
     null,
     ["Pork > Bones & Broth", "Slow Cooking", "Fresh Chilled", "Budget Friendly"],
-    "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?q=80&w=1200&auto=format&fit=crop",
+    "/images/pork-hock.webp",
     {
       seo_title: "Pork Trotters | Split Pig's Feet for Broth & Brawn — Mr Meat & Co",
       seo_meta_description: "Buy split Australian pork trotters online — pure gelatine for tonkotsu broth, brawn and sticky braises. Delivered cold across Sydney."
@@ -8348,7 +8348,7 @@ export const WHOLESALE_BULK_SUBCATEGORIES: WholesaleSubcategory[] = [
     slug: "bulk-beef",
     name: "Bulk Beef",
     description: "Quarter, half and whole beef carcass shares, bulk mince boxes and whole rump sub-primals. Angus and Angus-cross.",
-    image: "https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=1200&auto=format&fit=crop",
+    image: "/images/quarter-beef-share.webp",
   },
   {
     slug: "bulk-wagyu",
@@ -8360,31 +8360,31 @@ export const WHOLESALE_BULK_SUBCATEGORIES: WholesaleSubcategory[] = [
     slug: "bulk-lamb",
     name: "Bulk Lamb",
     description: "Half and whole lamb carcass shares, and bulk 6kg lamb variety packs.",
-    image: "https://images.unsplash.com/photo-1602498456745-e9503b30470b?q=80&w=1200&auto=format&fit=crop",
+    image: "/images/half-lamb-share.webp",
   },
   {
     slug: "bulk-pork",
     name: "Bulk Pork",
     description: "Half and whole pork carcass shares, 11kg pork variety packs and whole pork fillets.",
-    image: "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?q=80&w=1200&auto=format&fit=crop",
+    image: "/images/half-pork-share.webp",
   },
   {
     slug: "bulk-chicken",
     name: "Bulk Chicken",
     description: "Bulk chicken breast fillets, drumsticks, thigh fillets, chicken wings and 5kg schnitzel cartons.",
-    image: "https://images.unsplash.com/photo-1604503468506-a8da13d82791?q=80&w=1200&auto=format&fit=crop",
+    image: "/images/bulk-chicken-breast-fillets-2kg.webp",
   },
   {
     slug: "bulk-goat",
     name: "Bulk Goat",
     description: "Half and whole goat carcass shares, 2.5kg and 5kg diced goat curry cartons, and bone-in goat ribs.",
-    image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop",
+    image: "/images/bulk-goat-side.webp",
   },
   {
     slug: "bulk-sausages",
     name: "Bulk Sausages",
     description: "5kg and 10kg cartons of butcher beef sausages and 5kg gourmet sausage links.",
-    image: "https://images.unsplash.com/photo-1585325701165-351af916e581?q=80&w=1200&auto=format&fit=crop",
+    image: "/images/bulk-beef-sausages-5kg.webp",
   },
   {
     slug: "bulk-veal",

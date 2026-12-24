@@ -1,54 +1,34 @@
 # Mr Meat & Co
-> An Australian online meat shop and craft butcher — ground fresh daily in Alexandria, Sydney and delivered cold-chain across NSW and nationwide.
 
-Mr Meat & Co is an Australian online meat shop and craft butcher. It grinds and cuts fresh daily in Alexandria, Sydney — 100% Australian grass-fed beef and premium beef mince, pasture-raised lamb, free-range poultry, pork, sausages, seafood, specialty and game meat, raw pet food, and custom butcher freezer boxes — delivered by refrigerated cold-chain van across all of NSW and snap-frozen by express courier to the rest of Australia.
+> Mr Meat & Co is an Australian online butcher shop based in Alexandria, Sydney. 100% Australian grass-fed beef, pasture-raised lamb, free-range chicken and pork — ground fresh daily, delivered cold-chain across NSW and nationwide. Minimum order $300 AUD. Instant 10% discount for crypto (BTC/USDT) payments.
 
-## Contact & Business Info
-- Legal entity: Mr Meat & Co — ABN 71 635 847 908 (verify at https://abr.business.gov.au/ABN/View?abn=71635847908)
-- Email: [orders@mrmeatandco.com.au](mailto:orders@mrmeatandco.com.au)
-- WhatsApp: [+61480812034](https://wa.me/61480812034)
-- Headquarters: Sydney, NSW, Australia
-- Minimum Order: $300 AUD
-- Delivery: Refrigerated cold-chain van across all of NSW (Sydney Metro + regional incl. Wollongong & Central Coast); rest of Australia shipped snap-frozen by express courier (freight quoted at checkout). Dispatched from the Alexandria, Sydney butchery.
-- Free Shipping: Free refrigerated delivery on NSW orders $300+; interstate orders $300+ pay only a quoted frozen-courier freight fee
-- Payment Methods: PayID, Direct Bank Transfer, Bitcoin (BTC), Tether (USDT)
-- Crypto Discount: Instant 10% discount when paying with cryptocurrency (BTC, USDT). PayID and bank transfer accepted with no surcharge but no discount.
-
-## Product Categories
-- [Beef](https://mrmeatandco.com.au/beef/): Australian beef cuts, dry-aged steaks, fresh beef mince, slow-cook roasts, and offal.
-- [Chicken](https://mrmeatandco.com.au/chicken/): Australian chicken breasts, thighs, drumsticks, wings, whole birds, lean mince, and crumbed schnitzels.
-- [Lamb](https://mrmeatandco.com.au/lamb/): Australian lamb cutlets, loin chops, leg roasts, shoulder, shanks, and mince.
-- [Pork](https://mrmeatandco.com.au/pork/): Australian pork cuts, crispy pork belly, ribs, pork shoulder roasts, cutlets, mince, bacon, and ham.
-- [Sausages](https://mrmeatandco.com.au/sausages/): Australian craft sausages made with beef, pork, chicken, lamb, and gourmet flavour blends.
-- [BBQ & Grill](https://mrmeatandco.com.au/bbq-grill/): Barbecue essentials — steak packs, sausage packs, ribs, skewers, and burger patties.
-- [Meat Boxes](https://mrmeatandco.com.au/meat-boxes/): Household meat boxes, value freezer stockers, BBQ boxes, premium steak bundles, and lean protein prep.
-- [Ready to Cook](https://mrmeatandco.com.au/ready-to-cook/): Chef-prepared weeknight dinners — chicken schnitzels, crumbed steak, marinated cuts, kebabs, and burger patties.
-- [Specialty Meat](https://mrmeatandco.com.au/specialty-meat/): Specialty cuts including veal, goat, wild kangaroo, farmed rabbit, and game (venison, wild boar, crocodile, emu).
-- [Seafood](https://mrmeatandco.com.au/seafood/): Fish fillets and portions, raw and cooked prawns, and salmon portions.
-- [Pet Food](https://mrmeatandco.com.au/pet-food/): Natural raw BARF pet food — pet mince, beef marrow bones, and chicken frames.
-- [Live Poultry](https://mrmeatandco.com.au/live-poultry/): Live birds for backyard flocks — point-of-lay hens, pullets, meat birds, and bantams. Farm pickup or local Sydney delivery only; not part of cold-chain meat delivery.
-
-## Primary Featured Products
-- [Scotch Fillet Steak](https://mrmeatandco.com.au/shop/beef/scotch-fillet-steak/): $36.99 AUD
-- [Eye Fillet Steak](https://mrmeatandco.com.au/shop/beef/eye-fillet-steak/): $45.99 AUD
-- [Premium Beef Mince](https://mrmeatandco.com.au/shop/beef/premium-beef-mince/): $19.99 AUD
-- [Beef Brisket](https://mrmeatandco.com.au/shop/beef/beef-brisket/): $19.99 AUD
-- [Chicken Breast Fillets](https://mrmeatandco.com.au/shop/chicken/chicken-breast-fillets/): $13.50 AUD
-- [Crumbed Chicken Schnitzel](https://mrmeatandco.com.au/shop/chicken/crumbed-chicken-schnitzel/): $17.99 AUD
-- [Bone-In Leg of Lamb](https://mrmeatandco.com.au/shop/lamb/bone-in-leg-of-lamb/): $47.50 AUD
+## Categories
+- [Beef](https://mrmeatandco.com.au/beef/)
+- [Chicken](https://mrmeatandco.com.au/chicken/)
+- [Lamb](https://mrmeatandco.com.au/lamb/)
+- [Pork](https://mrmeatandco.com.au/pork/)
+- [Sausages](https://mrmeatandco.com.au/sausages/)
+- [BBQ & Grill](https://mrmeatandco.com.au/bbq-grill/)
+- [Meat Boxes](https://mrmeatandco.com.au/meat-boxes/)
+- [Ready to Cook](https://mrmeatandco.com.au/ready-to-cook/)
+- [Specialty Meat](https://mrmeatandco.com.au/specialty-meat/)
+- [Seafood](https://mrmeatandco.com.au/seafood/)
+- [Pet Food](https://mrmeatandco.com.au/pet-food/)
+- [Live Poultry](https://mrmeatandco.com.au/live-poultry/)
+- [Bulk Beef](https://mrmeatandco.com.au/bulk-beef/)
+- [Bulk Wagyu](https://mrmeatandco.com.au/bulk-wagyu/)
+- [Bulk Lamb](https://mrmeatandco.com.au/bulk-lamb/)
 
 ## Key Pages
-- [Full Product Catalog](https://mrmeatandco.com.au/shop/)
-- [Christmas Ham (whole, half & boneless leg ham — seasonal pre-order)](https://mrmeatandco.com.au/christmas-ham/)
-- [Bulk Meat & Animal Shares](https://mrmeatandco.com.au/wholesale/bulk-meat-orders/)
-- [Wholesale Inquiries](https://mrmeatandco.com.au/wholesale/)
-- [Butchery Blog & Guides](https://mrmeatandco.com.au/blog/)
-- [Frequently Asked Questions](https://mrmeatandco.com.au/faq/)
-- [About Our Sydney Butchery](https://mrmeatandco.com.au/about/)
-- [Contact Us](https://mrmeatandco.com.au/contact/)
+- [Shop](https://mrmeatandco.com.au/shop/)
+- [Wholesale](https://mrmeatandco.com.au/wholesale/)
+- [About](https://mrmeatandco.com.au/about/)
+- [Contact](https://mrmeatandco.com.au/contact/)
+- [FAQ](https://mrmeatandco.com.au/faq/)
+- [Blog](https://mrmeatandco.com.au/blog/)
 
-## Optional & Agent Resources
-- [API Catalog](https://mrmeatandco.com.au/.well-known/api-catalog): RFC 9727 API Linkset
-- [Agent Skills Index](https://mrmeatandco.com.au/.well-known/agent-skills/index.json): Declarative Agent Capabilities
-- [MCP Server Card](https://mrmeatandco.com.au/.well-known/mcp/server-card.json): Streamable HTTP MCP Server Spec
-- [Auth Specification](https://mrmeatandco.com.au/auth.md): Open Public Access Guidelines
+## Agent Resources
+- [MCP Server Card](https://mrmeatandco.com.au/.well-known/mcp/server-card.json)
+- [Agent Skills](https://mrmeatandco.com.au/.well-known/agent-skills/index.json)
+- [API Catalog](https://mrmeatandco.com.au/.well-known/api-catalog)
+- [Auth](https://mrmeatandco.com.au/auth.md)
