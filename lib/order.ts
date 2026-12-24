@@ -51,7 +51,7 @@ export function paymentMethodParts(
 export interface PaymentTermsOptions {
   orderNumber: string;
   contactEmail: string;
-  /** Display text for the WhatsApp number, e.g. "+61 480 812 034". */
+  /** Display text for the WhatsApp number, e.g. "+61 480 811 308". */
   whatsapp: string;
   /** Full wa.me link, pre-filled — build with lib/whatsapp.ts#waPaymentConfirmationLink. */
   whatsappLink: string;

@@ -281,7 +281,7 @@ function Composer({ passcode }: { passcode: string }) {
         <input
           value={customerPhone}
           onChange={(e) => setCustomerPhone(e.target.value)}
-          placeholder="0480 812 034"
+          placeholder="0480 811 308"
           className="w-full px-3 py-2.5 bg-[#1C1212] border border-[#991B1B]/40 rounded-xl text-white text-sm"
         />
       </div>

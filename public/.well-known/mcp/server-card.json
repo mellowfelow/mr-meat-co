@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "description": "Australian online meat shop and craft butcher — fresh daily in Alexandria, Sydney, delivered cold-chain across NSW and nationwide",
     "homepage": "https://mrmeatandco.com.au",
-    "contact": { "email": "orders@mrmeatandco.com.au", "whatsapp": "+61480812034" }
+    "contact": { "email": "orders@mrmeatandco.com.au", "whatsapp": "+61480811308" }
   },
   "transport": {
     "type": "streamable-http",

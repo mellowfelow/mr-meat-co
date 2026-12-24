@@ -29,7 +29,7 @@ const freeShipMatch = siteSrc.match(/freeShippingThreshold:\s*(\d+)/);
 const freeShip = freeShipMatch ? parseInt(freeShipMatch[1]) : 300;
 
 const whatsappMatch = siteSrc.match(/whatsapp:\s*['"]([^'"]+)['"]/);
-const whatsapp = whatsappMatch?.[1]?.replace(/\D/g, '') || '61480812034';
+const whatsapp = whatsappMatch?.[1]?.replace(/\D/g, '') || '61480811308';
 
 const emailMatch = siteSrc.match(/email:\s*['"]([^@'"]+@[^'"]+)['"]/);
 const email = emailMatch?.[1] || 'orders@mrmeatandco.com.au';
