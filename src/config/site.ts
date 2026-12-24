@@ -9867,6 +9867,590 @@ We carry **F1 Wagyu** — Wagyu genetics over the same grass-fed Angus base as t
     ],
     cta: { label: "Shop F1 Wagyu →", href: "/beef/wagyu/", note: "Scotch fillet, porterhouse, rump and mince — F1 Wagyu over our grass-fed Angus base." },
   },
+  {
+    slug: "how-to-defrost-meat-safely",
+    title: "How to Defrost Meat Safely: Fridge, Water & Microwave Methods",
+    excerpt: "The three safe ways to thaw frozen meat plus the mistakes that cause food poisoning. A complete guide for every cut from mince to whole roasts.",
+    category: "Meat Education",
+    date: "2026-12-20",
+    readTime: "5 min read",
+    image: "/images/family-meat-box.webp",
+    primaryKeyword: "how to defrost meat",
+    seoTitle: "How to Defrost Meat Safely (Fridge, Water, Microwave)",
+    metaDescription: "How to defrost meat safely — the three approved methods for thawing beef, chicken, lamb and pork, plus the common mistakes that cause food poisoning.",
+    secondaryKeywords: ["defrost meat safely", "thaw frozen meat", "how long to defrost chicken", "defrost beef mince", "thawing meat in fridge"],
+    content: `Frozen meat is a money-saver — especially when you buy a [bulk meat box](/meat-boxes/) or a [quarter beef share](/wholesale/bulk-meat-orders/bulk-beef/) — but thawing it badly can land you in hospital. Here are the three safe methods and the science behind them.
+
+## Method 1 — Fridge thaw (best quality, plan ahead)
+
+Move the frozen pack from the freezer to the coldest shelf of the fridge. The meat stays below 5°C the whole time, so bacteria never get a head start.
+
+| Cut | Fridge thaw time |
+|---|---|
+| Mince, sausages, thin steaks | 12–24 hours |
+| Thick steaks, chops, chicken pieces | 24 hours |
+| Small roast (1–2kg) | 24–36 hours |
+| Large roast, whole chicken | 36–48 hours |
+| Quarter/half beef share cuts | 48–72 hours |
+
+Once thawed in the fridge, raw meat keeps another 1–2 days before cooking.
+
+## Method 2 — Cold water thaw (same day)
+
+Seal the meat in a leak-proof bag, submerge in cold tap water, and change the water every 30 minutes. A 1kg pack of [beef mince](/beef/mince-diced/) thaws in about an hour; a 2kg roast in 2–3 hours. Cook immediately after thawing — don't refrigerate and save for later.
+
+**Never use warm or hot water.** The outside hits the danger zone (5–60°C) while the centre is still frozen, and bacteria multiply fast on the warm surface.
+
+## Method 3 — Microwave thaw (emergency only)
+
+Use the defrost setting and cook the meat immediately afterward. Microwaves thaw unevenly — parts of the surface start cooking while the middle is still icy — so the meat must go straight into the pan or oven.
+
+## The bench method is NOT safe
+
+Leaving meat on the bench at room temperature is the most common food-safety mistake in Australian kitchens. The outside reaches 20–25°C within an hour while the core is still frozen. That warm surface is a bacterial incubator. The fridge and cold-water methods avoid this entirely.
+
+## Can you refreeze thawed meat?
+
+Yes, **if it was thawed in the fridge** and hasn't been sitting out. The texture may suffer slightly (ice crystals break cell walls), but it's safe. Meat thawed by water or microwave must be cooked first — you can then freeze the cooked dish.
+
+## Storing frozen meat long-term
+
+Vacuum-sealed cuts from our [butcher boxes](/meat-boxes/) keep 6–12 months at -18°C. Home-wrapped meat in zip-lock bags is best used within 3–4 months before freezer burn sets in. Label everything with the date.`,
+    faqs: [
+      { question: "How long does it take to defrost meat in the fridge?", answer: "Mince and thin steaks take 12–24 hours, thick steaks and chops about 24 hours, small roasts 24–36 hours and large roasts or whole chickens 36–48 hours in the fridge." },
+      { question: "Can you defrost meat on the bench?", answer: "No — the outer surface reaches the bacterial danger zone (5–60°C) within an hour while the inside is still frozen. Use the fridge, cold water or microwave instead." },
+      { question: "Can you refreeze thawed meat?", answer: "Yes, if it was thawed in the fridge and hasn't been sitting out. Meat thawed by cold water or microwave should be cooked first before refreezing." },
+      { question: "Is it safe to defrost meat in hot water?", answer: "No. Hot water raises the surface temperature into the danger zone too quickly. Use cold tap water, changing it every 30 minutes, to thaw meat safely on the same day." },
+    ],
+    cta: { label: "Shop meat boxes →", href: "/meat-boxes/", note: "Vacuum-sealed for long freezer life — family, BBQ and bulk boxes." },
+  },
+  {
+    slug: "how-to-bbq-steak-perfectly",
+    title: "How to BBQ Steak Perfectly: Temperature, Timing & Resting",
+    excerpt: "The step-by-step method for a restaurant-quality steak on any barbecue — charcoal, gas or flat plate — plus internal temperatures for every doneness.",
+    category: "Recipes",
+    date: "2026-12-18",
+    readTime: "6 min read",
+    image: "/images/bbq-rump-steak-pack.webp",
+    primaryKeyword: "how to bbq steak",
+    seoTitle: "How to BBQ Steak Perfectly: Temps, Timing & Resting",
+    metaDescription: "How to BBQ steak perfectly every time — charcoal, gas or flat plate. Internal temperatures for rare to well done, the resting rule, and which cuts work best.",
+    secondaryKeywords: ["bbq steak", "steak on bbq", "how to cook steak on bbq", "steak internal temperature", "best steak for bbq"],
+    content: `A great steak on the barbecue comes down to three things: the right cut at room temperature, a screaming-hot grill, and knowing when to pull it. Here's the method that works every time.
+
+## Choose the right cut
+
+Not every steak suits the barbecue. You want at least 2cm thick and enough marbling to stay juicy over high heat:
+
+- **[Scotch fillet](/shop/beef/scotch-fillet-steak/)** — the king of the BBQ. Heavy marbling, forgiving, juicy even at medium.
+- **[Porterhouse](/shop/beef/porterhouse-steak/)** — leaner than scotch, more beefy flavour, best at medium-rare.
+- **[Rump](/shop/beef/rump-steak/)** — best value, big flavour, slightly firmer. Don't cook past medium.
+- **[Eye fillet](/shop/beef/eye-fillet-steak/)** — the most tender cut but leanest; baste with butter.
+
+Thin-cut steaks and minute steaks cook too fast to develop a crust before the inside overcooks. Save those for the pan.
+
+## The method
+
+1. **Temper.** Pull steaks from the fridge 30 minutes before cooking. Cold meat hitting a hot grill gives you a grey band of overcooked meat around the outside.
+2. **Season simply.** Coarse salt and cracked pepper, both sides, just before grilling. Oil the meat, not the grill.
+3. **Preheat hard.** The grill should be too hot to hold your hand over for more than 2 seconds. 250–300°C surface temperature.
+4. **Sear.** Place steaks at a 45° angle to the grill bars. Don't move them for 2–3 minutes. Flip once. Touch them as little as possible — every move costs you crust.
+5. **Check temp.** Use a probe thermometer in the thickest part. Pull 3–4°C below target — carryover cooking finishes it during the rest.
+
+## Internal temperatures (pull temp → final after rest)
+
+| Doneness | Pull at | Final temp |
+|---|---|---|
+| Rare | 46°C | 50°C |
+| Medium-rare | 52°C | 56°C |
+| Medium | 57°C | 61°C |
+| Medium-well | 63°C | 67°C |
+| Well done | 68°C | 72°C |
+
+## Rest it
+
+Rest the steak on a warm plate, loosely tented with foil, for **the same time you cooked it**. A 6-minute cook gets a 6-minute rest. Resting redistributes the juices — cut too early and they pool on the board instead of staying in the meat.
+
+## The finish
+
+Slice against the grain for rump and flank cuts. Scotch fillet and porterhouse can go to the plate whole. A knob of butter on top while it rests is never wrong.
+
+Browse our [BBQ steak packs](/bbq-grill/steaks/) or build your own selection from the [beef range](/beef/).`,
+    faqs: [
+      { question: "How hot should the BBQ be for steak?", answer: "As hot as it goes — aim for 250–300°C surface temperature. You should not be able to hold your hand over the grill for more than 2 seconds. This heat is what builds the crust." },
+      { question: "How long do you rest steak after BBQ?", answer: "Rest it for the same time you cooked it. A 6-minute cook gets a 6-minute rest on a warm plate, loosely tented with foil. This redistributes the juices evenly through the meat." },
+      { question: "What is the best steak for the BBQ?", answer: "Scotch fillet is the most forgiving thanks to its heavy marbling. Porterhouse gives more beefy flavour at a leaner price point. Rump is the best value. All three should be at least 2cm thick." },
+      { question: "Should you oil the steak or the grill?", answer: "Oil the steak, not the grill. A light coat of neutral oil on the meat prevents sticking and helps the salt and pepper form a crust without dripping fat onto the coals." },
+    ],
+    cta: { label: "Shop BBQ steaks →", href: "/bbq-grill/steaks/", note: "Scotch fillet, porterhouse, rump — cut thick for the grill." },
+  },
+  {
+    slug: "meal-prep-meat-guide",
+    title: "Meal Prep With Meat: A Week of Protein in 2 Hours",
+    excerpt: "How to batch-cook a full week of high-protein meals from bulk meat — the cuts, the cook, the containers and the macros.",
+    category: "Guides",
+    date: "2026-12-15",
+    readTime: "7 min read",
+    image: "/images/meal-prep-meat-box.webp",
+    primaryKeyword: "meal prep meat",
+    seoTitle: "Meal Prep With Meat: A Week of Protein in 2 Hours",
+    metaDescription: "Meal prep with meat — how to batch-cook a full week of high-protein meals in 2 hours using bulk cuts. The method, the macros and the best cuts to buy.",
+    secondaryKeywords: ["meal prep", "meal prep ideas", "high protein meal prep", "bulk meat for meal prep", "chicken meal prep"],
+    content: `Meal prep is the fastest way to eat well and save money, and buying [bulk meat](/wholesale/bulk-meat-orders/) is what makes it affordable. Here's the two-hour Sunday system that covers five days of lunches and dinners.
+
+## The shopping list (feeds one person, 5 days)
+
+- 1kg [chicken breast fillets](/chicken/breast/) — the lean protein base
+- 500g [lean beef mince](/beef/mince-diced/) — for bowls and wraps
+- 500g [diced beef](/shop/beef/diced-beef/) — for a slow-cooked batch
+- 500g [pork loin steaks](/pork/steaks-chops/) — a flavour change mid-week
+
+Total: 2.5kg of protein for approximately $50–60. A [lean protein meat box](/meat-boxes/lean/) does this in one click.
+
+## The two-hour cook
+
+**Hour 1 — Oven and slow cooker**
+- Season chicken breasts with salt, pepper and smoked paprika. Bake at 190°C fan for 22 minutes. Rest, then slice.
+- Brown diced beef hard in a hot pan, then transfer to a slow cooker with onion, garlic, tinned tomatoes, stock and dried herbs. Set to low for 4 hours (it finishes while you do everything else, or overnight).
+
+**Hour 2 — Stovetop**
+- Brown beef mince with cumin, chilli and garlic. Add beans, corn and tomato for a taco/bowl filling.
+- Pan-sear pork loin steaks 3 minutes a side. Rest and slice.
+
+## Portioning
+
+Divide into containers: 150–200g protein per meal, with rice, roast vegetables or salad greens added fresh each morning. Five lunches, five dinners — 10 containers.
+
+## Macros per container (approximate)
+
+| Protein source | Protein | Fat | Calories |
+|---|---|---|---|
+| Chicken breast (180g) | 42g | 4g | 210 |
+| Lean beef mince (150g cooked) | 32g | 10g | 230 |
+| Diced beef stew (180g) | 36g | 8g | 220 |
+| Pork loin (160g) | 38g | 6g | 210 |
+
+## Storage
+
+Refrigerated meal prep lasts 3–4 days safely. For a full five days, freeze the Thursday and Friday containers and move them to the fridge on Wednesday night. Chicken is the most sensitive — eat it first if you're not freezing.
+
+## Scaling up
+
+For a couple or a family, double the quantities. Our [freezer filler box](/meat-boxes/freezer/) and [bulk mince boxes](/wholesale/bulk-meat-orders/bulk-beef/) bring the per-kg price down significantly when you're prepping for the week.`,
+    faqs: [
+      { question: "How long does meal-prepped meat last in the fridge?", answer: "Cooked meat keeps 3–4 days in the fridge at or below 4°C. For a full 5-day prep, freeze the last 1–2 days' containers and thaw them in the fridge the night before." },
+      { question: "What is the best meat for meal prep?", answer: "Chicken breast for lean protein, lean beef mince for versatile bowls and wraps, and diced beef for slow-cooked batches. Pork loin steaks add variety. Buy them together in a lean protein box to save." },
+      { question: "How much meat per person for meal prep?", answer: "Plan 150–200g of cooked protein per meal. That's roughly 2.5kg of raw meat per person for 10 meals (5 days of lunch and dinner)." },
+      { question: "Is it cheaper to meal prep with bulk meat?", answer: "Yes — buying 5kg or 10kg bulk boxes drops the per-kg price significantly compared to buying individual packs. A bulk mince box, for example, can save 15–25% per kilo." },
+    ],
+    cta: { label: "Shop lean protein box →", href: "/meat-boxes/lean/", note: "Pre-portioned lean cuts for the week — chicken, beef and pork." },
+  },
+  {
+    slug: "best-meat-for-slow-cooker",
+    title: "Best Meat for the Slow Cooker: 10 Cuts That Fall Apart",
+    excerpt: "The cheap, tough cuts that become the best meals — which meat to slow cook, what temperature, how long, and common mistakes.",
+    category: "Meat Education",
+    date: "2026-12-12",
+    readTime: "6 min read",
+    image: "/images/beef-chuck-roast.webp",
+    primaryKeyword: "best meat for slow cooker",
+    seoTitle: "Best Meat for the Slow Cooker: 10 Cuts That Fall Apart",
+    metaDescription: "The best meat for the slow cooker — 10 tough, cheap cuts that fall apart into fork-tender meals. Which to buy, how long to cook, and the mistakes to avoid.",
+    secondaryKeywords: ["slow cooker meat", "slow cook beef", "best beef for slow cooker", "slow cooker lamb", "slow cooker recipes meat"],
+    content: `The secret to a great slow-cooked meal is choosing the right cut. You want connective tissue, collagen and fat — the things that make a steak tough are exactly what melt into rich, silky sauce over 6–8 hours.
+
+## The 10 best cuts for the slow cooker
+
+### Beef
+1. **[Beef cheeks](/shop/beef/beef-cheeks/)** — the gold standard. Dense collagen that melts completely. 8 hours low.
+2. **[Chuck steak / blade roast](/shop/beef/beef-chuck-steak/)** — well-marbled, affordable, shreds beautifully. 6–8 hours low.
+3. **[Beef shin / osso buco](/shop/beef/beef-osso-buco/)** — bone-in gives body to the sauce. 8 hours low.
+4. **[Beef brisket](/shop/beef/beef-brisket/)** — slices or shreds; classic for pulled beef. 8–10 hours low.
+5. **[Diced beef](/shop/beef/diced-beef/)** — pre-cut from chuck or blade, ready to go. 6 hours low.
+6. **[Beef short ribs](/shop/beef/beef-short-ribs/)** — rich, beefy, bone-in. 7–8 hours low.
+
+### Lamb
+7. **[Lamb shanks](/shop/lamb/lamb-shanks/)** — the pub-menu classic. 7–8 hours low until the meat falls off the bone.
+8. **[Lamb shoulder](/shop/lamb/lamb-shoulder/)** — bone-in or boneless, shreds for wraps and salads. 8 hours low.
+9. **[Diced lamb](/shop/lamb/diced-lamb/)** — fast prep for curries and tagines. 6 hours low.
+
+### Pork
+10. **[Pork shoulder](/shop/pork/pork-shoulder-roast/)** — the base of pulled pork. 8–10 hours low with a rub.
+
+## Cuts that DON'T work
+
+Lean, tender cuts — eye fillet, chicken breast, pork loin — have no connective tissue to break down. They dry out and go stringy in a slow cooker. Use those on the grill or in the pan instead.
+
+## The basic method
+
+1. **Brown the meat** in a hot pan first. This isn't about "sealing in juices" (a myth) — it's about the Maillard reaction, which builds the deep flavour that separates a great slow-cook from a boiled one.
+2. **Build the base.** Onion, carrot, celery, garlic, tomato paste, a splash of red wine or stock.
+3. **Low and slow.** 6–8 hours on LOW is almost always better than 3–4 on HIGH. Low gives the collagen time to melt completely.
+4. **Don't lift the lid.** Every peek drops the temperature 10–15°C and adds 20 minutes to the cook.
+
+## Common mistakes
+
+- **Too much liquid.** The slow cooker traps moisture — you need less than you think. Barely covering halfway is enough.
+- **Not browning first.** It takes 5 minutes and doubles the flavour.
+- **Wrong cut.** Lean meat dries out. See above.
+- **Adding dairy too early.** Cream and yoghurt split over hours. Stir them in during the last 20 minutes.
+
+Browse all our [slow-cook cuts](/beef/slow-cook/) or start with a [beef chuck roast](/shop/beef/beef-chuck-roast/).`,
+    faqs: [
+      { question: "What is the best cut of beef for the slow cooker?", answer: "Beef cheeks are the gold standard — dense collagen that melts into fork-tender meat over 8 hours. Chuck steak, brisket, shin and short ribs all work excellently too." },
+      { question: "How long does beef take in a slow cooker?", answer: "Most cuts need 6–8 hours on LOW. Beef cheeks, brisket and large roasts benefit from 8–10 hours. HIGH cuts the time roughly in half but LOW gives better texture." },
+      { question: "Should you brown meat before slow cooking?", answer: "Yes — browning in a hot pan first creates Maillard flavour that you can't get in the slow cooker. It takes 5 minutes and makes a noticeable difference to the final dish." },
+      { question: "Why is my slow cooker meat dry?", answer: "You've probably used too lean a cut. Lean meat like eye fillet or chicken breast has no connective tissue to melt and dries out over hours. Use cuts with collagen: chuck, cheeks, shanks, shoulder." },
+    ],
+    cta: { label: "Shop slow-cook cuts →", href: "/beef/slow-cook/", note: "Beef cheeks, chuck, brisket, shin — the cuts that fall apart." },
+  },
+  {
+    slug: "how-to-cook-pork-belly",
+    title: "How to Cook Pork Belly: Crispy Skin, Melt-in-the-Mouth Meat",
+    excerpt: "The complete guide to pork belly — how to get crackling every time, the oven method, the slow-cook method, and what to serve it with.",
+    category: "Recipes",
+    date: "2026-12-10",
+    readTime: "6 min read",
+    image: "/images/pork-belly.webp",
+    primaryKeyword: "how to cook pork belly",
+    seoTitle: "How to Cook Pork Belly: Crispy Skin Every Time",
+    metaDescription: "How to cook pork belly with crispy crackling skin and melt-in-the-mouth meat — the oven method, the slow-cook method, and what to serve it with.",
+    secondaryKeywords: ["pork belly recipe", "crispy pork belly", "pork belly in oven", "slow cook pork belly", "pork belly crackling"],
+    content: `[Pork belly](/shop/pork/pork-belly/) is one of the most rewarding cuts in the kitchen — cheap, forgiving, and when you nail the crackling, nothing else comes close. Here's how to do it.
+
+## Method 1 — Roast pork belly with crackling (the classic)
+
+This is the method for a Sunday roast or a crowd.
+
+1. **Score the skin.** Use a sharp knife or a Stanley blade to cut parallel lines 1cm apart through the skin and into the fat, but NOT through to the meat. Scoring lets the fat render and the skin blister.
+2. **Dry the skin.** Pat the skin completely dry with paper towel. For the crispiest result, leave it uncovered in the fridge overnight — the cold, dry air dehydrates the surface.
+3. **Salt heavily.** Rub coarse salt into the scored skin. The salt draws moisture and helps the skin puff.
+4. **Roast hot, then low.** Start at 240°C fan for 25–30 minutes until the skin starts crackling. Then drop to 160°C and roast for 1.5–2 hours until the meat is tender (internal 75°C). A 1.5kg piece takes about 2 hours total.
+5. **Rest 15 minutes**, then carve across the scoring lines.
+
+**If the crackling doesn't crackle:** cut it off, place it skin-side-up under a hot grill for 3–5 minutes, watching constantly. It'll puff and crisp in seconds.
+
+## Method 2 — Slow-cooked pork belly
+
+For Asian-style braises, bao buns, and ramen.
+
+1. Cut the belly into large chunks (5–6cm).
+2. Blanch in boiling water for 5 minutes to remove impurities. Drain.
+3. Braise in soy, mirin, star anise, ginger and sugar on LOW for 6–8 hours (or 3 hours in the oven at 150°C, covered).
+4. The meat should be spoonable, the fat translucent and gelatinous.
+
+## Method 3 — Pork belly slices on the BBQ
+
+[Pork belly slices](/shop/pork/pork-belly-slices/) are pre-cut to 1cm thick. Marinate in soy, honey, garlic and sesame for 30 minutes, then grill over medium heat 3–4 minutes a side. The fat renders onto the coals and you get a sweet, charred, sticky result.
+
+## What to serve with pork belly
+
+- **Roast:** apple sauce, roast potatoes, steamed greens, gravy from the pan juices.
+- **Braised:** steamed rice, pickled cucumber, spring onion.
+- **BBQ slices:** slaw, rice, kimchi, or in a bao bun with hoisin and pickled daikon.
+
+## Buying pork belly
+
+We sell [whole pork belly pieces](/shop/pork/pork-belly/) (1–2kg, skin on, scored on request) and [pork belly slices](/shop/pork/pork-belly-slices/) pre-cut for the grill. Both are Australian, pasture-raised, with no added water.`,
+    faqs: [
+      { question: "How do you get crispy crackling on pork belly?", answer: "Score the skin at 1cm intervals, dry it thoroughly (overnight uncovered in the fridge is best), rub with coarse salt, then roast at 240°C fan for 25–30 minutes before dropping to 160°C to cook the meat through." },
+      { question: "How long does pork belly take to cook in the oven?", answer: "About 2 hours total for a 1.5kg piece — 25–30 minutes at 240°C for the crackling, then 1.5 hours at 160°C until the meat is tender and reads 75°C internally." },
+      { question: "Can you slow cook pork belly?", answer: "Yes — cut it into chunks, blanch, then braise in soy, mirin and aromatics for 6–8 hours on low. The meat becomes spoonable and the fat melts into the sauce. No crackling with this method, but incredible texture." },
+      { question: "Should you boil pork belly before roasting?", answer: "Not for the roast method — boiling would waterlog the skin and ruin your crackling. Blanching is only for the slow-braised Asian method, where it removes impurities before the long cook." },
+    ],
+    cta: { label: "Shop pork belly →", href: "/shop/pork/pork-belly/", note: "Whole pieces and slices — Australian, pasture-raised, skin on." },
+  },
+  {
+    slug: "goat-meat-cooking-guide",
+    title: "Goat Meat: How to Cook It, Where to Buy It & Why It's Underrated",
+    excerpt: "Goat is the most eaten red meat on the planet — except in Australia. How to cook it, what cuts to start with, and why it deserves a spot in your kitchen.",
+    category: "Meat Education",
+    date: "2026-12-08",
+    readTime: "6 min read",
+    image: "/images/goat-curry-pieces.webp",
+    primaryKeyword: "goat meat",
+    seoTitle: "Goat Meat: How to Cook It & Where to Buy It in Australia",
+    metaDescription: "Goat meat is lean, sustainable and the most eaten red meat on Earth. How to cook goat curry, roast leg and ribs, plus where to buy goat meat online in Australia.",
+    secondaryKeywords: ["goat meat recipes", "buy goat meat", "goat curry recipe", "how to cook goat", "goat meat near me"],
+    content: `Goat is the most consumed red meat in the world — across the Middle East, Africa, South-East Asia, the Caribbean and the Indian subcontinent, it's the default. In Australia it's still niche, which means it's affordable, abundant (we have one of the world's largest feral goat populations), and far more sustainable than the cattle industry wants you to know.
+
+## Why goat?
+
+- **Lean.** Lower in fat and cholesterol than beef, lamb and pork.
+- **Sustainable.** Most Australian goat is harvested from feral herds that damage native vegetation — eating it is pest control.
+- **Flavour.** Stronger than lamb, less gamey than venison. Pairs brilliantly with spice.
+- **Cheap.** Because demand is low in Australia, quality goat costs less per kilo than equivalent beef or lamb cuts.
+
+## The best cuts to start with
+
+- **[Goat curry pieces](/shop/specialty-meat/goat-curry-pieces/)** — diced shoulder and leg, the classic base for a slow-cooked curry. The collagen melts into the sauce.
+- **[Goat leg](/shop/specialty-meat/goat-leg/)** — roast it low and slow like a lamb leg. 160°C, 3–4 hours, covered.
+- **[Goat shoulder](/shop/specialty-meat/goat-shoulder/)** — the pulled-pork equivalent. 8 hours in the slow cooker with North African or Caribbean spices.
+- **[Goat loin chops](/shop/specialty-meat/goat-loin-chops/)** — marinate and grill like lamb cutlets, 3 minutes a side.
+
+## A simple goat curry
+
+1. Brown 1kg [goat curry pieces](/shop/specialty-meat/goat-curry-pieces/) in batches in a hot pan.
+2. Soften onion, garlic, ginger. Add cumin, coriander, turmeric, garam masala, chilli.
+3. Return the goat, add tinned tomatoes and a cup of stock.
+4. Simmer covered for 2–2.5 hours on the stove, or 6–8 hours on LOW in a slow cooker.
+5. Finish with fresh coriander and serve with basmati rice and naan.
+
+The long cook transforms the tough connective tissue into a rich, thick sauce — don't rush it.
+
+## Buying goat meat in Australia
+
+Goat is hard to find in supermarkets. We carry a [full goat range](/specialty-meat/goat/) — curry pieces, leg, shoulder, loin chops, rack and diced — all Australian, delivered cold-chain. Bulk orders including [half and whole goat shares](/wholesale/bulk-meat-orders/bulk-goat/) are available for restaurants and large families.`,
+    faqs: [
+      { question: "What does goat meat taste like?", answer: "Stronger than lamb but less gamey than venison. It has a distinctive, slightly sweet flavour that takes spice and aromatics beautifully — which is why it's the default curry meat across most of the world." },
+      { question: "Is goat meat healthy?", answer: "Yes — goat is leaner than beef, lamb and pork, lower in cholesterol, and high in iron. It's one of the healthiest red meats available." },
+      { question: "How long does goat take to cook?", answer: "Goat has dense connective tissue that needs time to break down. Curries and braises need 2–2.5 hours on the stove or 6–8 hours in a slow cooker. Quick cuts like loin chops only need 3 minutes a side on the grill." },
+      { question: "Where can I buy goat meat in Sydney?", answer: "We deliver goat meat across Sydney and Australia — curry pieces, leg, shoulder, loin chops and bulk shares. Order online and it arrives cold-chain from our Alexandria butchery." },
+    ],
+    cta: { label: "Shop goat meat →", href: "/specialty-meat/goat/", note: "Australian goat — curry pieces, leg, shoulder, loin chops and bulk shares." },
+  },
+  {
+    slug: "how-to-cook-lamb-shanks",
+    title: "How to Cook Lamb Shanks: Oven, Slow Cooker & Pressure Cooker",
+    excerpt: "Three methods for fall-off-the-bone lamb shanks — the pub-menu classic you can make at home for a fraction of the price.",
+    category: "Recipes",
+    date: "2026-12-05",
+    readTime: "5 min read",
+    image: "/images/lamb-shanks.webp",
+    primaryKeyword: "how to cook lamb shanks",
+    seoTitle: "How to Cook Lamb Shanks (Oven, Slow Cooker, Pressure)",
+    metaDescription: "How to cook lamb shanks three ways — oven braised, slow cooker and pressure cooker. Fall-off-the-bone tender, with a rich gravy, for a fraction of restaurant price.",
+    secondaryKeywords: ["lamb shanks recipe", "slow cooker lamb shanks", "braised lamb shanks", "lamb shanks in oven", "lamb shank cooking time"],
+    content: `[Lamb shanks](/shop/lamb/lamb-shanks/) are one of the best-value cuts on the lamb — packed with collagen that melts into an impossibly rich, sticky gravy when cooked low and slow. Here are three methods.
+
+## Method 1 — Oven braise (best flavour)
+
+1. Season shanks with salt and pepper. Brown them hard in a hot, oven-safe pot (Dutch oven or cast iron) — 3–4 minutes per side until deeply caramelised.
+2. Remove shanks. Soften onion, carrot, celery and garlic in the same pot.
+3. Add 2 tbsp tomato paste, cook for 1 minute. Deglaze with a glass of red wine, scraping the base.
+4. Add 2 cups beef or lamb stock, a sprig of rosemary, a bay leaf. Return the shanks — the liquid should come halfway up.
+5. Cover and braise at **160°C for 2.5–3 hours**, turning once. The meat should pull cleanly from the bone.
+6. Remove shanks, reduce the sauce on the stove if it's too thin. Serve over mash with steamed greens.
+
+## Method 2 — Slow cooker (set and forget)
+
+Follow the same browning and base steps, then transfer everything to the slow cooker. Cook on **LOW for 7–8 hours** or HIGH for 4–5 hours. The result is slightly softer than oven-braised but requires zero attention.
+
+## Method 3 — Pressure cooker (weeknight speed)
+
+Brown the shanks and build the base as above. Lock the lid, cook at **HIGH pressure for 35–40 minutes**, then natural release for 15 minutes. Total time under an hour, with a result close to the 3-hour oven braise.
+
+## How many shanks per person?
+
+One shank per adult is the standard serve — they're a generous cut. For kids or lighter eaters, one between two with extra mash and vegetables.
+
+## What to serve with lamb shanks
+
+- **Classic:** creamy mash, steamed broccolini, the braising sauce as gravy.
+- **Mediterranean:** soft polenta, roasted root vegetables, gremolata (parsley, lemon zest, garlic).
+- **Middle Eastern:** couscous, roasted eggplant, yoghurt, pomegranate.
+
+## Buying lamb shanks
+
+We sell [lamb shanks](/shop/lamb/lamb-shanks/) in pairs and bulk packs — Australian, pasture-raised, properly trimmed. They're one of the most affordable cuts on the lamb and they feed a crowd impressively.`,
+    faqs: [
+      { question: "How long do lamb shanks take to cook?", answer: "In the oven: 2.5–3 hours at 160°C. In the slow cooker: 7–8 hours on LOW. In a pressure cooker: 35–40 minutes at high pressure plus 15 minutes natural release." },
+      { question: "Should you brown lamb shanks first?", answer: "Yes — browning builds deep Maillard flavour in the meat and the pot. It takes 10 minutes and makes a significant difference to the final dish and the gravy." },
+      { question: "How many lamb shanks per person?", answer: "One shank per adult is the standard serve. They're a generous cut, so one between two works for lighter eaters or kids, especially with plenty of mash and vegetables." },
+      { question: "Can you overcook lamb shanks?", answer: "They're very forgiving, but yes — past 4 hours in the oven the meat can start to dry out even in liquid. The slow cooker is more forgiving. Pull them when the meat slides off the bone easily." },
+    ],
+    cta: { label: "Shop lamb shanks →", href: "/shop/lamb/lamb-shanks/", note: "Australian pasture-raised lamb shanks — pairs and bulk packs." },
+  },
+  {
+    slug: "chicken-thigh-vs-breast",
+    title: "Chicken Thigh vs Breast: Which to Buy and When",
+    excerpt: "Thigh is cheaper, juicier and harder to overcook. Breast is leaner and faster. Here's when to use each — plus the cuts in between.",
+    category: "Meat Education",
+    date: "2026-12-02",
+    readTime: "5 min read",
+    image: "/images/chicken-thigh-fillets.webp",
+    primaryKeyword: "chicken thigh vs breast",
+    seoTitle: "Chicken Thigh vs Breast: Which to Buy and When",
+    metaDescription: "Chicken thigh vs breast — taste, nutrition, price and which to use for every recipe. Plus the cuts in between: drumsticks, maryland, tenderloins and wings.",
+    secondaryKeywords: ["chicken breast or thigh", "chicken thigh", "chicken breast", "is chicken thigh healthier", "chicken thigh recipes"],
+    content: `It's the most common question at the counter: thigh or breast? The honest answer is both, but for different jobs. Here's the breakdown.
+
+## The head-to-head
+
+| | Chicken breast | Chicken thigh |
+|---|---|---|
+| Fat | ~3% (very lean) | ~8–10% |
+| Protein per 100g | ~31g | ~26g |
+| Price per kg | Higher | Lower |
+| Flavour | Mild, clean | Richer, more "chickeny" |
+| Forgiveness | Low — overcooks fast | High — stays juicy |
+| Best for | Schnitzel, salad, meal prep, stir-fry | Curry, braise, BBQ, roast, casserole |
+
+## When to buy breast
+
+- **[Chicken breast fillets](/chicken/breast/)** are the go-to when you want lean, clean protein with a mild flavour that takes on whatever seasoning you give it. Schnitzel, Caesar salad, chicken parmigiana, stir-fry strips, and meal-prep containers.
+- **The risk:** breast dries out fast. It goes from perfect to sawdust in 60 seconds past 74°C. Use a probe thermometer, or pound it thin for even cooking.
+- **[Chicken tenderloins](/shop/chicken/chicken-tenderloins/)** are the tender strip under the breast — same lean profile, cooks in 3 minutes, perfect for kids.
+
+## When to buy thigh
+
+- **[Chicken thigh fillets](/chicken/thigh/)** are cheaper, juicier and almost impossible to overcook. They're the better choice for curries, slow cookers, casseroles, kebabs and anything on the BBQ.
+- **[Bone-in thighs](/shop/chicken/bone-in-chicken-thighs/)** and **[drumsticks](/shop/chicken/chicken-drumsticks/)** are cheaper again and give you richer flavour from the bone. Roast them at 200°C for 35–40 minutes.
+- **[Chicken maryland](/shop/chicken/chicken-maryland/)** is the thigh and drumstick in one piece — the pub-menu classic.
+
+## The cuts in between
+
+- **[Wings](/chicken/wings/)** — all skin and bone, made for the BBQ and the air-fryer. Low meat yield but maximum flavour.
+- **[Whole chicken](/shop/chicken/whole-chicken/)** — the most economical option per kilo. Roast it, then use the carcass for stock.
+- **[Chicken mince](/chicken/mince/)** — available as breast mince (ultra-lean) or thigh mince (more moisture and flavour). See our [chicken mince dinner guide](/blog/chicken-mince-weeknight-dinners/).
+
+## The bottom line
+
+Buy **breast** when you need lean protein and you'll control the cook precisely. Buy **thigh** when you want flavour, forgiveness and value. For most weeknight dinners, thigh wins.`,
+    faqs: [
+      { question: "Is chicken thigh healthier than breast?", answer: "Breast is leaner (3% fat vs 8–10%) and higher in protein per 100g. Thigh has more fat but also more iron and zinc. Both are healthy — breast is better for strict calorie counting, thigh for overall flavour and nutrient density." },
+      { question: "Why is chicken thigh cheaper than breast?", answer: "Demand — Australians overwhelmingly prefer breast, so thigh is priced lower to move. It's arguably the better-value cut: more flavour, more forgiving to cook, and cheaper per kilo." },
+      { question: "Can I substitute chicken thigh for breast in a recipe?", answer: "Almost always yes. Thigh takes 2–3 minutes longer to cook through and has more fat, so reduce any added oil. It works better than breast in curries, braises and anything slow-cooked." },
+      { question: "What temperature should chicken reach internally?", answer: "74°C in the thickest part for both breast and thigh. Breast dries out quickly past this, so pull it right on target. Thigh is more forgiving and stays juicy even at 80°C." },
+    ],
+    cta: { label: "Shop chicken →", href: "/chicken/", note: "Breast, thigh, drumstick, wings, whole birds — free-range, delivered fresh." },
+  },
+  {
+    slug: "bulk-meat-buying-guide",
+    title: "Buying Meat in Bulk: How to Save 20–30% Without Wasting a Gram",
+    excerpt: "How to buy bulk meat online in Australia — what to order, how much freezer space you need, how to portion and store it, and the real savings.",
+    category: "Guides",
+    date: "2026-11-28",
+    readTime: "7 min read",
+    image: "/images/freezer-filler-meat-box.webp",
+    primaryKeyword: "buy meat in bulk",
+    seoTitle: "Buying Meat in Bulk: Save 20–30% Without Waste",
+    metaDescription: "How to buy meat in bulk in Australia — what to order, how much freezer space you need, how to portion and store it, and the real savings compared to weekly shopping.",
+    secondaryKeywords: ["bulk meat online", "buy bulk beef", "bulk meat delivery", "wholesale meat", "meat in bulk Australia"],
+    content: `Buying meat in bulk is the single biggest grocery saving most Australian families aren't making. The per-kilo price drops 20–30% compared to weekly supermarket shops, and with a decent freezer and a vacuum sealer, nothing goes to waste.
+
+## How much can you actually save?
+
+| Cut | Supermarket (approx) | Bulk price | Saving |
+|---|---|---|---|
+| Beef mince (5kg box) | $18–22/kg | $14–16/kg | ~25% |
+| Chicken breast (2kg) | $14–16/kg | $11–13/kg | ~20% |
+| Lamb forequarter chops (bulk) | $18–22/kg | $14–17/kg | ~25% |
+| Beef sausages (5kg) | $14–16/kg | $10–12/kg | ~30% |
+
+The savings compound — a family of four eating 1kg of meat a day saves $50–80 a week buying in bulk.
+
+## What to order first
+
+Start with the cuts you eat every week:
+
+- **[Bulk beef mince (5kg or 10kg)](/wholesale/bulk-meat-orders/bulk-beef/)** — the staple. Comes in 1kg portions, snap-frozen.
+- **[Bulk chicken breast fillets (2kg)](/wholesale/bulk-meat-orders/bulk-chicken/)** — individually portioned, ready for the freezer.
+- **[Bulk beef sausages (5kg)](/wholesale/bulk-meat-orders/bulk-sausages/)** — BBQ and weeknight staple.
+- **[Family meat box](/meat-boxes/family/)** — a curated mix of beef, chicken, pork and lamb, portioned for the week.
+
+Once you're comfortable, graduate to **[quarter](/wholesale/bulk-meat-orders/bulk-beef/) or [half beef shares](/wholesale/bulk-meat-orders/bulk-beef/)** — a whole section of the animal, butchered into steaks, roasts, mince and diced, for the lowest per-kilo price of all.
+
+## How much freezer space do you need?
+
+- **5–10kg order:** fits in the freezer compartment of a standard fridge.
+- **20–30kg order (family box or half-lamb):** needs a small chest freezer (200L).
+- **Quarter or half beef (40–100kg):** needs a dedicated chest freezer (300–500L).
+
+A chest freezer costs $300–500 and pays for itself in 2–3 bulk orders through the savings alone.
+
+## Storing bulk meat
+
+- **Vacuum-sealed** cuts (how ours arrive) keep 6–12 months at -18°C without freezer burn.
+- **Re-wrapped at home** in zip-lock bags: 3–4 months before quality drops.
+- **Label everything** with the cut name and date. Rotate stock: new packs go to the bottom.
+- **Thaw in the fridge** — see our [defrosting guide](/blog/how-to-defrost-meat-safely/) for safe methods.
+
+## The minimum order
+
+Our minimum order is $${300} AUD with free refrigerated delivery across NSW. Interstate orders ship frozen in insulated packaging. Crypto payments (BTC/USDT) get an instant 10% discount.
+
+Browse [bulk meat orders](/wholesale/bulk-meat-orders/) or start with a [meat box](/meat-boxes/) if you're not ready for a full bulk commitment.`,
+    faqs: [
+      { question: "How much do you save buying meat in bulk?", answer: "Typically 20–30% per kilo compared to supermarket prices. The savings are highest on everyday cuts like mince, sausages and chicken breast — a family of four can save $50–80 a week." },
+      { question: "How long does bulk frozen meat last?", answer: "Vacuum-sealed meat keeps 6–12 months at -18°C. Home-wrapped meat in zip-lock bags is best used within 3–4 months. Label everything with the date and rotate your stock." },
+      { question: "What size freezer do I need for bulk meat?", answer: "A 5–10kg order fits in a standard fridge freezer. A family box or half-lamb (20–30kg) needs a small 200L chest freezer. A quarter or half beef (40–100kg) needs a 300–500L chest freezer." },
+      { question: "What is the minimum order for bulk meat delivery?", answer: "Our minimum order is $300 AUD, which includes free refrigerated delivery across NSW. Interstate orders ship frozen in insulated packaging with a quoted freight fee." },
+    ],
+    cta: { label: "Shop bulk meat →", href: "/wholesale/bulk-meat-orders/", note: "Bulk beef, lamb, chicken, pork — delivered cold-chain from Alexandria." },
+  },
+  {
+    slug: "how-to-make-beef-jerky-at-home",
+    title: "How to Make Beef Jerky at Home (Oven & Dehydrator)",
+    excerpt: "Make better beef jerky than the packet for a third of the price — the cut, the marinade, the drying method and how to store it.",
+    category: "Recipes",
+    date: "2026-11-25",
+    readTime: "6 min read",
+    image: "/images/rump-steak.webp",
+    primaryKeyword: "how to make beef jerky",
+    seoTitle: "How to Make Beef Jerky at Home (Oven & Dehydrator)",
+    metaDescription: "How to make beef jerky at home — the best cut, a simple marinade, oven and dehydrator methods, and how to store it. Better than the packet, a third of the price.",
+    secondaryKeywords: ["beef jerky recipe", "homemade beef jerky", "make beef jerky", "beef jerky marinade", "best meat for jerky"],
+    content: `Shop-bought beef jerky costs $80–120/kg. Homemade jerky from [rump steak](/shop/beef/rump-steak/) costs $20–25/kg and tastes better because you control the salt, sugar and smoke. Here's the method.
+
+## Choose the right cut
+
+You want **lean, dense-grained beef** with minimal marbling. Fat doesn't dehydrate — it goes rancid.
+
+- **[Rump](/shop/beef/rump-steak/)** — the classic jerky cut. Lean, beefy, affordable.
+- **[Topside roast](/shop/beef/beef-topside-roast/)** — very lean, slices cleanly.
+- **Eye of round** — the leanest option, mild flavour.
+
+Avoid scotch fillet and rib eye — too much fat. [Beef brisket](/shop/beef/beef-brisket/) makes interesting jerky but takes longer to trim.
+
+## Slice it right
+
+- Freeze the meat for 1–2 hours until firm but not solid. This makes thin, even slicing much easier.
+- Slice **against the grain**, 3–4mm thick. Against the grain gives you tender jerky that tears easily; with the grain makes it chewy and ropey.
+- Uniform thickness is critical — thin pieces will dry out and thick pieces stay raw in the middle.
+
+## The marinade (makes 1kg of jerky)
+
+- 80ml soy sauce
+- 40ml Worcestershire sauce
+- 1 tbsp smoked paprika
+- 1 tsp garlic powder
+- 1 tsp onion powder
+- 1 tsp cracked black pepper
+- 1 tbsp brown sugar (or honey)
+- Optional: 1 tsp chilli flakes for heat
+
+Combine everything in a zip-lock bag with the sliced beef. Marinate in the fridge for **8–24 hours**, turning once.
+
+## Drying method 1 — Oven
+
+1. Preheat to the lowest setting (usually 60–80°C). If your oven only goes to 100°C, prop the door open with a wooden spoon.
+2. Lay strips on oven racks over a baking tray (to catch drips). Don't overlap.
+3. Dry for **3–5 hours**, flipping once. The jerky is done when it bends and cracks but doesn't snap.
+
+## Drying method 2 — Dehydrator
+
+Set to 65–70°C and load the trays. 4–6 hours, rotating trays once. This is the more consistent method — the oven works fine but temperatures fluctuate.
+
+## Storage
+
+- **Room temperature:** 1–2 weeks in an airtight container or zip-lock bag.
+- **Fridge:** 1–2 months.
+- **Freezer:** 6+ months (vacuum-seal for best results).
+
+Add a silica gel packet to the bag if you're storing at room temperature — it absorbs residual moisture and extends shelf life.
+
+## Yield
+
+Expect roughly **40–45% yield** — 1kg of raw beef makes about 400–450g of jerky. That's normal; the weight loss is water.`,
+    faqs: [
+      { question: "What is the best cut of beef for jerky?", answer: "Rump and topside are the best — lean, dense-grained and affordable. Avoid well-marbled cuts like scotch fillet; fat doesn't dehydrate and goes rancid." },
+      { question: "How long does it take to make beef jerky?", answer: "8–24 hours marinating plus 3–5 hours drying in the oven or 4–6 hours in a dehydrator. Total elapsed time is about a day, but active work is only 30 minutes." },
+      { question: "How long does homemade beef jerky last?", answer: "1–2 weeks at room temperature in an airtight container, 1–2 months in the fridge, or 6+ months frozen. Vacuum-sealing extends all of these." },
+      { question: "How much jerky does 1kg of beef make?", answer: "About 400–450g. The 55–60% weight loss is all water — the protein, flavour and nutrients are concentrated, which is why jerky is so calorie-dense per gram." },
+    ],
+    cta: { label: "Shop rump steak →", href: "/shop/beef/rump-steak/", note: "The classic jerky cut — lean, beefy, delivered fresh." },
+  },
 ];
 
 export const PAGES = {
